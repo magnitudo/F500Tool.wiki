@@ -7,6 +7,5 @@
 http://www.youtube.com/watch?v=PTBI5MK3YA4&feature=player_embedded
 
 Заливал вот такие картинки:
-![image](http://www.ebay-forum.ru/phpBB2/index.php?app=core&module=attach&section=attach&attach_rel_module=post&attach_id=41373)
+![image](http://www.ebay-forum.ru/phpBB2/uploads/monthly_09_2012/post-203290-0-17180700-1347650178.jpg)
 ![image](http://www.ebay-forum.ru/phpBB2/uploads/monthly_09_2012/post-203290-0-92673600-1347650178.jpg)
-
