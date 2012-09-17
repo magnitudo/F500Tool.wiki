@@ -1,1 +1,1 @@
-[HowTo](HowTo)
+[HowTo](https://github.com/magnitudo/F500Tool/wiki/HowTo)
