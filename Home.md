@@ -1,1 +1,1 @@
-Welcome to the F500Tool wiki!
+[HowTo](HowTo)
