@@ -1,3 +1,6 @@
+Скачать программу:
+[https://github.com/magnitudo/F500Tool/releases](https://github.com/magnitudo/F500Tool/releases)
+
 Что нужно делать:
 
 1. Открыть программой полную прошивку строго той версии, которая залита в ваш регистратор
